@@ -1,0 +1,11 @@
+{
+  "name": "jps-shared",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Shared utilities for LifeVault and Atoll",
+  "exports": {
+    "./encryption": "./src/encryption.js",
+    "./accessGate": "./src/accessGate.js",
+    "./pinCrypto": "./src/pinCrypto.js"
+  }
+}
